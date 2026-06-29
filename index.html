@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="らーめん輝 本店 - 八王子の豚骨醤油ラーメン専門店">
+  <title>らーめん輝 - 極みの肉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <img src="ramen.jpg/IMG_1507.png" alt="らーめん輝 ロゴ">
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="#info">お知らせ<br><span>Information</span></a></li>
+          <li><a href="#menu">メニュー<br><span>Menu</span></a></li>
+          <li><a href="#shop">店舗案内<br><span>Shop</span></a></li>
+          <li><a href="#contact">お問い合わせ<br><span>Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-visual">
+        <img src="ramen.jpg/hero-visual.png" alt="" class="hero-heading-img">
+        <p class="hero-lead">迫力満点な王道らーめん</p>
+      </div>
+      <div class="hero-chevron" aria-hidden="true"></div>
+    </section>
+
+    <section class="about" aria-label="店舗イメージ">
+      <img src="ramen.jpg/LINE_20260531_214624.jpg" alt="こだわりの肉らーめん" class="about-poster" loading="lazy">
+    </section>
+
+    <section class="info" id="info">
+      <div class="container">
+        <h2>お知らせ</h2>
+        <div class="info-cards">
+          <article class="info-card">
+            <h3>新メニュー</h3>
+            <p>期間限定の「冷やしらーめん」「つけ麺」はメニュー欄の流れるバナーでご確認いただけます。</p>
+          </article>
+          <article class="info-card">
+            <h3>おみくじ</h3>
+            <p>「らーめんおみくじ」で今日のラーメン運勢を占えます。</p>
+          </article>
+          <article class="info-card">
+            <h3>メニュー</h3>
+            <p>写真付きのメニューをスクロールしながらご覧いただけます。左右からスライドインする紹介形式です。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="omikuji-section" id="omikuji-section">
+      <div class="container">
+        <h2>らーめんおみくじ</h2>
+        <p class="section-lead">今日のラーメン運勢を占ってみましょう</p>
+        <div class="omikuji-stage">
+          <img src="ramen.jpg/omikuji-box.png" alt="おみくじ箱" class="omikuji-box" id="omikuji-box">
+        </div>
+        <button type="button" class="draw-btn" id="draw-omikuji">おみくじを引く</button>
+      </div>
+    </section>
+
+    <div class="omikuji-modal" id="omikuji-modal" hidden aria-hidden="true">
+      <div class="omikuji-card" role="dialog" aria-labelledby="omikuji-title">
+        <p class="omikuji-label">今日の運勢</p>
+        <h3 id="omikuji-title"></h3>
+        <p id="omikuji-message"></p>
+        <p id="omikuji-reward" class="omikuji-reward"></p>
+        <button type="button" class="draw-btn" id="omikuji-close">閉じる</button>
+      </div>
+    </div>
+
+    <section class="menu" id="menu">
+      <div class="menu-showcase-header">
+        <p class="menu-showcase-label">Menu</p>
+        <h2 class="menu-showcase-title">メニュー</h2>
+      </div>
+
+      <div class="menu-showcase-featured" id="menu-showcase-featured">
+        <p class="loading-message">メニューを読み込み中...</p>
+      </div>
+
+      <aside class="menu-limited-promo" aria-label="期間限定メニュー">
+        <div class="menu-limited-promo-frame">
+        <div class="menu-limited-promo-head">
+          <p class="menu-limited-label">期間限定</p>
+          <p class="menu-limited-lead">今だけの限定メニュー</p>
+        </div>
+        <div class="menu-limited-marquee">
+          <div class="menu-limited-track">
+            <div class="menu-limited-pair">
+              <a href="menu-hiyashi-ramen.html" class="menu-limited-card">
+                <img src="ramen.jpg/menu-hiyashi.png" alt="冷やしらーめん" class="menu-limited-photo">
+                <span class="menu-limited-name">冷やしらーめん</span>
+                <span class="menu-limited-price">¥1,000</span>
+              </a>
+              <a href="menu-tsukemen.html" class="menu-limited-card">
+                <img src="ramen.jpg/menu-tsukemen.png" alt="つけ麺" class="menu-limited-photo">
+                <span class="menu-limited-name">つけ麺</span>
+                <span class="menu-limited-price">¥1,000</span>
+              </a>
+            </div>
+            <div class="menu-limited-pair" aria-hidden="true">
+              <a href="menu-hiyashi-ramen.html" class="menu-limited-card" tabindex="-1">
+                <img src="ramen.jpg/menu-hiyashi.png" alt="" class="menu-limited-photo">
+                <span class="menu-limited-name">冷やしらーめん</span>
+                <span class="menu-limited-price">¥1,000</span>
+              </a>
+              <a href="menu-tsukemen.html" class="menu-limited-card" tabindex="-1">
+                <img src="ramen.jpg/menu-tsukemen.png" alt="" class="menu-limited-photo">
+                <span class="menu-limited-name">つけ麺</span>
+                <span class="menu-limited-price">¥1,000</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </aside>
+
+      <div class="menu-showcase-scroll" id="menu-showcase-scroll" aria-label="メニュー一覧">
+      </div>
+    </section>
+
+    <section class="hours" id="hours">
+      <div class="container">
+        <h2>営業時間</h2>
+        <p class="section-lead">毎日、午前6時から営業しています</p>
+        <div class="hours-content">
+          <div class="hours-item">
+            <h3>毎日</h3>
+            <p>6:00 - 15:00　ラストオーダー15分前</p>
+          </div>
+          <div class="hours-item">
+            <h3>定休日</h3>
+            <p>年末年始</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="access" id="shop">
+      <div class="container">
+        <h2>店舗案内</h2>
+        <p class="section-lead">八王子・狭間エリア</p>
+        <div class="access-content">
+          <div class="access-info">
+            <h3>住所</h3>
+            <p>〒193-0834<br>東京都八王子市東浅川町562-1</p>
+          </div>
+          <div class="access-info">
+            <h3>電話番号</h3>
+            <p><a href="tel:0426737166">042-673-7166</a></p>
+          </div>
+          <div class="access-info">
+            <h3>アクセス</h3>
+            <p>京王線狭間駅から徒歩15分<br>
+              駐車場：2軒先にある提携駐車場をご利用ください。ご利用の際は駐車券を店員に渡してください。
+              隣のすた丼屋さんの提携駐車場も利用可能です。</p>
+          </div>
+        </div>
+        <div class="google-map-wrap">
+          <iframe
+            title="らーめん輝 本店の地図"
+            src="https://www.google.com/maps?q=%E3%82%89%E3%83%BC%E3%81%BF%E3%82%93%E8%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E6%9D%B1%E6%B5%85%E5%B7%9D%E7%94%BA562-1&hl=ja&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="google-map-link">
+          <a href="https://maps.app.goo.gl/bPwG37cM6Hx9YDfGA" target="_blank" rel="noopener noreferrer">Googleマップで大きく見る →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>お問い合わせ</h2>
+        <p class="section-lead">ご質問・ご要望はこちらから</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">お名前</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">メッセージ</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">送信する</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 らーめん輝　本店. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
