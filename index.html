@@ -20,6 +20,7 @@
           <li><a href="#info">お知らせ<br><span>Information</span></a></li>
           <li><a href="#menu">メニュー<br><span>Menu</span></a></li>
           <li><a href="#shop">店舗案内<br><span>Shop</span></a></li>
+          <li><a href="#sns">公式SNS<br><span>SNS</span></a></li>
           <li><a href="#contact">お問い合わせ<br><span>Contact</span></a></li>
         </ul>
       </nav>
@@ -41,17 +42,22 @@
 
     <section class="info" id="info">
       <div class="container">
+        <p class="info-section-label">Information</p>
         <h2>お知らせ</h2>
+        <p class="info-section-lead">店舗からの最新情報</p>
         <div class="info-cards">
           <article class="info-card">
+            <span class="info-card-badge" aria-hidden="true">新</span>
             <h3>新メニュー</h3>
             <p>期間限定の「冷やしらーめん」「つけ麺」はメニュー欄の流れるバナーでご確認いただけます。</p>
           </article>
           <article class="info-card">
+            <span class="info-card-badge" aria-hidden="true">占</span>
             <h3>おみくじ</h3>
             <p>「らーめんおみくじ」で今日のラーメン運勢を占えます。</p>
           </article>
           <article class="info-card">
+            <span class="info-card-badge" aria-hidden="true">麺</span>
             <h3>メニュー</h3>
             <p>写真付きのメニューをスクロールしながらご覧いただけます。左右からスライドインする紹介形式です。</p>
           </article>
@@ -99,24 +105,24 @@
         <div class="menu-limited-marquee">
           <div class="menu-limited-track">
             <div class="menu-limited-pair">
-              <a href="menu-hiyashi-ramen.html" class="menu-limited-card">
+              <a href="menu-detail.html?id=hiyashi-ramen" class="menu-limited-card">
                 <img src="ramen.jpg/menu-hiyashi.png" alt="冷やしらーめん" class="menu-limited-photo">
                 <span class="menu-limited-name">冷やしらーめん</span>
                 <span class="menu-limited-price">¥1,000</span>
               </a>
-              <a href="menu-tsukemen.html" class="menu-limited-card">
+              <a href="menu-detail.html?id=tsukemen" class="menu-limited-card">
                 <img src="ramen.jpg/menu-tsukemen.png" alt="つけ麺" class="menu-limited-photo">
                 <span class="menu-limited-name">つけ麺</span>
                 <span class="menu-limited-price">¥1,000</span>
               </a>
             </div>
             <div class="menu-limited-pair" aria-hidden="true">
-              <a href="menu-hiyashi-ramen.html" class="menu-limited-card" tabindex="-1">
+              <a href="menu-detail.html?id=hiyashi-ramen" class="menu-limited-card" tabindex="-1">
                 <img src="ramen.jpg/menu-hiyashi.png" alt="" class="menu-limited-photo">
                 <span class="menu-limited-name">冷やしらーめん</span>
                 <span class="menu-limited-price">¥1,000</span>
               </a>
-              <a href="menu-tsukemen.html" class="menu-limited-card" tabindex="-1">
+              <a href="menu-detail.html?id=tsukemen" class="menu-limited-card" tabindex="-1">
                 <img src="ramen.jpg/menu-tsukemen.png" alt="" class="menu-limited-photo">
                 <span class="menu-limited-name">つけ麺</span>
                 <span class="menu-limited-price">¥1,000</span>
@@ -131,43 +137,72 @@
       </div>
     </section>
 
-    <section class="hours" id="hours">
+    <div class="shop-info">
+    <section class="hours shop-block" id="hours">
       <div class="container">
-        <h2>営業時間</h2>
-        <p class="section-lead">毎日、午前6時から営業しています</p>
-        <div class="hours-content">
-          <div class="hours-item">
-            <h3>毎日</h3>
-            <p>6:00 - 15:00　ラストオーダー15分前</p>
+        <p class="shop-section-label">Hours &amp; Shop</p>
+        <h2>営業時間・店舗案内</h2>
+        <p class="shop-section-lead">らーめん輝 本店 — 八王子・狭間エリア</p>
+
+        <div class="shop-glance" aria-label="店舗概要">
+          <div class="shop-glance-item">
+            <span class="shop-glance-label">営業時間</span>
+            <strong class="shop-glance-value">毎日 6:00〜15:00</strong>
           </div>
-          <div class="hours-item">
-            <h3>定休日</h3>
-            <p>年末年始</p>
+          <div class="shop-glance-item">
+            <span class="shop-glance-label">定休日</span>
+            <strong class="shop-glance-value">年末年始</strong>
+          </div>
+          <div class="shop-glance-item shop-glance-item--tel">
+            <span class="shop-glance-label">電話</span>
+            <a class="shop-glance-value shop-glance-tel" href="tel:0426737166">042-673-7166</a>
+          </div>
+        </div>
+
+        <div class="hours-hero shop-card">
+          <div class="hours-hero-main">
+            <p class="hours-hero-label">毎日営業</p>
+            <p class="hours-hero-time">
+              <span class="hours-hero-open">6:00</span>
+              <span class="hours-hero-sep" aria-hidden="true">〜</span>
+              <span class="hours-hero-close">15:00</span>
+            </p>
+            <p class="hours-hero-note">ラストオーダーは閉店15分前</p>
+          </div>
+          <div class="hours-hero-sub">
+            <p class="hours-hero-closed-label">定休日</p>
+            <p class="hours-hero-closed">年末年始のみ</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="access" id="shop">
+    <section class="access shop-block" id="shop">
       <div class="container">
-        <h2>店舗案内</h2>
-        <p class="section-lead">八王子・狭間エリア</p>
-        <div class="access-content">
-          <div class="access-info">
-            <h3>住所</h3>
-            <p>〒193-0834<br>東京都八王子市東浅川町562-1</p>
+        <h3 class="shop-subheading">店舗情報</h3>
+        <dl class="shop-details">
+          <div class="shop-details-row">
+            <dt><span class="shop-card-badge" aria-hidden="true">住</span>住所</dt>
+            <dd>
+              <span class="shop-postal">〒193-0834</span>
+              東京都八王子市東浅川町562-1
+            </dd>
           </div>
-          <div class="access-info">
-            <h3>電話番号</h3>
-            <p><a href="tel:0426737166">042-673-7166</a></p>
+          <div class="shop-details-row">
+            <dt><span class="shop-card-badge" aria-hidden="true">電</span>電話番号</dt>
+            <dd><a href="tel:0426737166" class="shop-tel-link">042-673-7166</a></dd>
           </div>
-          <div class="access-info">
-            <h3>アクセス</h3>
-            <p>京王線狭間駅から徒歩15分<br>
-              駐車場：2軒先にある提携駐車場をご利用ください。ご利用の際は駐車券を店員に渡してください。
-              隣のすた丼屋さんの提携駐車場も利用可能です。</p>
+          <div class="shop-details-row">
+            <dt><span class="shop-card-badge" aria-hidden="true">道</span>アクセス</dt>
+            <dd>
+              <ul class="shop-access-list">
+                <li>京王線<strong>狭間駅</strong>から徒歩<strong>15分</strong></li>
+                <li>2軒先の提携駐車場をご利用ください（駐車券を店員へ）</li>
+                <li>隣のすた丼屋さんの提携駐車場も利用可能</li>
+              </ul>
+            </dd>
           </div>
-        </div>
+        </dl>
         <div class="google-map-wrap">
           <iframe
             title="らーめん輝 本店の地図"
@@ -180,6 +215,17 @@
         <p class="google-map-link">
           <a href="https://maps.app.goo.gl/bPwG37cM6Hx9YDfGA" target="_blank" rel="noopener noreferrer">Googleマップで大きく見る →</a>
         </p>
+      </div>
+    </section>
+    </div>
+
+    <section class="sns-section" id="sns">
+      <div class="container">
+        <p class="sns-section-label">Follow Us</p>
+        <h2>公式SNS</h2>
+        <p class="sns-section-lead">最新情報・限定メニューはこちらから</p>
+        <div class="sns-app-icons" id="sns-app-icons" aria-label="公式SNSアプリリンク">
+        </div>
       </div>
     </section>
 
@@ -213,6 +259,8 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <nav class="sns-floating" id="sns-floating" aria-label="公式SNS（追従）"></nav>
 
   <script src="script.js"></script>
 </body>

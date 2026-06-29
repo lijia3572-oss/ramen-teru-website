@@ -313,11 +313,14 @@ h1, h2, h3, h4, h5, h6,
   font-size: clamp(1.2rem, 11.5cqw, 4rem);
   color: #fff;
   margin: 0;
-  padding: 0 2%;
+  padding: 0 4%;
   position: absolute;
   top: 2.5%;
-  left: 0;
-  right: 0;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 96%;
   z-index: 4;
   text-align: center;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
@@ -425,6 +428,8 @@ h1, h2, h3, h4, h5, h6,
         font-size: clamp(1.15rem, 12cqw, 3.6rem);
         top: 2%;
         letter-spacing: 0.02em;
+        left: 50%;
+        transform: translateX(-50%);
     }
 }
 
@@ -1519,41 +1524,188 @@ body:has(.menu-detail) {
 }
 
 .footer-social {
-    margin-bottom: 20px;
+    margin-bottom: 24px;
 }
 
 .footer-social-title {
     color: rgba(255, 255, 255, 0.9);
     font-size: 0.95rem;
     letter-spacing: 0.2em;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
 }
 
 .footer-social-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 16px;
 }
 
-.footer-social-links a {
-    display: inline-block;
-    padding: 10px 22px;
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: 999px;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 0.92rem;
-    letter-spacing: 0.08em;
-    background: rgba(178, 34, 34, 0.25);
-    transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.2s;
+/* 公式SNSセクション */
+.sns-section {
+    position: relative;
+    padding: clamp(48px, 8vw, 72px) 0;
+    background:
+        linear-gradient(180deg, #141010 0%, #2a1414 50%, #1a0c0c 100%);
+    overflow: hidden;
 }
 
-.footer-social-links a:hover {
-    background: rgba(178, 34, 34, 0.45);
-    border-color: rgba(255, 255, 255, 0.35);
+.sns-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(178, 34, 34, 0.35) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+.sns-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.sns-section-label {
+    font-family: var(--font-label-en);
+    text-align: center;
+    color: #d4af37;
+    letter-spacing: 0.22em;
+    font-size: 0.88rem;
+    margin-bottom: 10px;
+}
+
+.sns-section-label::before {
+    content: '[';
+    margin-right: 0.35em;
+}
+
+.sns-section-label::after {
+    content: ']';
+    margin-left: 0.35em;
+}
+
+.sns-section h2 {
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 10px;
     color: #fff;
-    transform: translateY(-2px);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.sns-section-lead {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+    margin-bottom: clamp(28px, 5vw, 40px);
+    line-height: 1.7;
+}
+
+.sns-app-icons {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: clamp(20px, 4vw, 32px);
+}
+
+.sns-app-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: min(140px, 30vw);
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.25s ease;
+}
+
+.sns-app-icon:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
+.sns-app-icon-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(72px, 16vw, 88px);
+    height: clamp(72px, 16vw, 88px);
+    border-radius: 22%;
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.18);
+}
+
+.sns-app-icon-mark svg {
+    width: 44%;
+    height: 44%;
+}
+
+.sns-app-icon--instagram .sns-app-icon-mark {
+    background: linear-gradient(135deg, #f58529 0%, #dd2a7b 45%, #8134af 100%);
+}
+
+.sns-app-icon--x .sns-app-icon-mark {
+    background: #000;
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.sns-app-icon--tiktok .sns-app-icon-mark {
+    background: linear-gradient(135deg, #25f4ee 0%, #000 48%, #fe2c55 100%);
+}
+
+.sns-app-icon-name {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.sns-app-icon-handle {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.72);
+    letter-spacing: 0.04em;
+    word-break: break-all;
+    text-align: center;
+}
+
+.sns-app-icons--compact .sns-app-icon {
+    width: auto;
+    gap: 8px;
+}
+
+.sns-app-icon--compact .sns-app-icon-mark {
+    width: 52px;
+    height: 52px;
+    border-radius: 18%;
+}
+
+.sns-app-icon--compact .sns-app-icon-name {
+    font-size: 0.78rem;
+}
+
+.sns-floating {
+    position: fixed;
+    right: 14px;
+    bottom: 18px;
+    z-index: 90;
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sns-floating .sns-app-icon {
+    width: auto;
+    gap: 0;
+}
+
+.sns-floating .sns-app-icon-mark {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+}
+
+.sns-floating .sns-app-icon-name,
+.sns-floating .sns-app-icon-handle {
+    display: none;
 }
 
 /* レスポンシブデザイン */
@@ -1737,6 +1889,8 @@ body:has(.menu-detail) {
         letter-spacing: 0.02em;
         top: 2%;
         font-size: clamp(1.15rem, 12cqw, 3.6rem);
+        left: 50%;
+        transform: translateX(-50%);
     }
 
     .logo h1 {
@@ -1774,9 +1928,12 @@ body:has(.menu-detail) {
         padding: 12px 20px;
     }
 
-    .footer-social-links a {
-        padding: 8px 16px;
-        font-size: 0.85rem;
+    .footer-social-links {
+        gap: 12px;
+    }
+
+    .sns-floating {
+        display: flex;
     }
 }
 
